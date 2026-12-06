@@ -1,8 +1,3 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Get a free hosted Postgres database in seconds: `npx create-db`
-
 generator client {
   provider = "prisma-client"
   output   = "../generated/prisma"
@@ -10,4 +5,188 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+}
+
+enum Role {
+  ADMIN
+  PROGRAM_MANAGER
+  PROJECT_MANAGER
+  TEAM_MEMBER
+}
+
+enum ProjectStatus {
+  PLANNED
+  ACTIVE
+  ON_HOLD
+  COMPLETED
+}
+
+enum TaskStatus {
+  TODO
+  IN_PROGRESS
+  DONE
+}
+
+enum MilestoneStatus {
+  PENDING
+  ACHIEVED
+}
+
+enum RiskType {
+  RISK
+  ISSUE
+}
+
+enum RiskStatus {
+  OPEN
+  CLOSED
+}
+
+enum MitigationStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  DONE
+}
+
+model Department {
+  id        Int        @id @default(autoincrement())
+  name      String     @unique
+  employees Employee[]
+
+  @@map("departments")
+}
+
+model Employee {
+  id              Int          @id @default(autoincrement())
+  name            String
+  email           String       @unique
+  passwordHash    String       @map("password_hash")
+  role            Role
+  jobTitle        String?      @map("job_title")
+  departmentId    Int          @map("department_id")
+  department      Department   @relation(fields: [departmentId], references: [id])
+  ownedPrograms   Program[]
+  managedProjects Project[]
+  tasks           Task[]
+  risks           Risk[]
+  allocations     Allocation[]
+
+  @@index([departmentId])
+  @@map("employees")
+}
+
+model Program {
+  id          Int       @id @default(autoincrement())
+  name        String    @unique
+  description String?
+  ownerId     Int       @map("owner_id")
+  owner       Employee  @relation(fields: [ownerId], references: [id])
+  projects    Project[]
+
+  @@index([ownerId])
+  @@map("programs")
+}
+
+model Project {
+  id             Int           @id @default(autoincrement())
+  name           String
+  description    String?
+  programId      Int           @map("program_id")
+  managerId      Int           @map("manager_id")
+  status         ProjectStatus @default(PLANNED)
+  startDate      DateTime      @map("start_date") @db.Date
+  plannedEndDate DateTime      @map("planned_end_date") @db.Date
+  actualEndDate  DateTime?     @map("actual_end_date") @db.Date
+  plannedBudget  Decimal       @map("planned_budget") @db.Decimal(12, 2)
+  program        Program       @relation(fields: [programId], references: [id])
+  manager        Employee      @relation(fields: [managerId], references: [id])
+  tasks          Task[]
+  milestones     Milestone[]
+  risks          Risk[]
+  allocations    Allocation[]
+  expenses       Expense[]
+
+  @@index([programId])
+  @@index([managerId])
+  @@map("projects")
+}
+
+model Task {
+  id              Int        @id @default(autoincrement())
+  projectId       Int        @map("project_id")
+  title           String
+  assigneeId      Int?       @map("assignee_id")
+  status          TaskStatus @default(TODO)
+  percentComplete Int        @default(0) @map("percent_complete")
+  startDate       DateTime?  @map("start_date") @db.Date
+  dueDate         DateTime   @map("due_date") @db.Date
+  completedDate   DateTime?  @map("completed_date") @db.Date
+  project         Project    @relation(fields: [projectId], references: [id])
+  assignee        Employee?  @relation(fields: [assigneeId], references: [id])
+
+  @@index([projectId])
+  @@index([assigneeId])
+  @@map("tasks")
+}
+
+model Milestone {
+  id           Int             @id @default(autoincrement())
+  projectId    Int             @map("project_id")
+  name         String
+  targetDate   DateTime        @map("target_date") @db.Date
+  achievedDate DateTime?       @map("achieved_date") @db.Date
+  status       MilestoneStatus @default(PENDING)
+  project      Project         @relation(fields: [projectId], references: [id])
+
+  @@index([projectId])
+  @@map("milestones")
+}
+
+model Risk {
+  id               Int              @id @default(autoincrement())
+  projectId        Int              @map("project_id")
+  type             RiskType
+  title            String
+  description      String?
+  probability      Int
+  impact           Int
+  status           RiskStatus       @default(OPEN)
+  mitigationPlan   String?          @map("mitigation_plan")
+  mitigationStatus MitigationStatus @default(NOT_STARTED) @map("mitigation_status")
+  ownerId          Int?             @map("owner_id")
+  createdAt        DateTime         @default(now()) @map("created_at")
+  project          Project          @relation(fields: [projectId], references: [id])
+  owner            Employee?        @relation(fields: [ownerId], references: [id])
+
+  @@index([projectId])
+  @@index([ownerId])
+  @@map("risks")
+}
+
+model Allocation {
+  id                Int      @id @default(autoincrement())
+  employeeId        Int      @map("employee_id")
+  projectId         Int      @map("project_id")
+  allocationPercent Int      @map("allocation_percent")
+  startDate         DateTime @map("start_date") @db.Date
+  endDate           DateTime @map("end_date") @db.Date
+  employee          Employee @relation(fields: [employeeId], references: [id])
+  project           Project  @relation(fields: [projectId], references: [id])
+
+  @@index([employeeId])
+  @@index([projectId])
+  @@map("allocations")
+}
+
+model Expense {
+  id          Int      @id @default(autoincrement())
+  projectId   Int      @map("project_id")
+  description String
+  category    String?
+  amount      Decimal  @db.Decimal(12, 2)
+  expenseDate DateTime @map("expense_date") @db.Date
+  project     Project  @relation(fields: [projectId], references: [id])
+
+  @@index([projectId])
+  @@map("expenses")
 }
