@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
+    "scripts": {
     "dev": "tsx watch src/server.ts",
-    "build": "tsc",
+    "build": "prisma generate",
+    "typecheck": "tsc --noEmit",
     "test": "jest",
     "seed": "tsx prisma/seed.ts"
   },
