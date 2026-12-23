@@ -11,5 +11,5 @@
     "skipLibCheck": true,
     "resolveJsonModule": true
   },
-  "include": ["src", "api", "prisma.config.ts"]
+    "include": ["src", "api", "prisma.config.ts", "prisma/seed.ts"]
 }
