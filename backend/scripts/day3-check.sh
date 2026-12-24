@@ -28,10 +28,23 @@ login pm priya.sharma@deliveryos.demo
 login tm rahul.verma@deliveryos.demo
 login tm2 sneha.patil@deliveryos.demo
 
-PROJECT=$(curl -s -b "$TMP/pm.txt" "$BASE/projects" | field "o.projects[0].id")
-PROGRAM=$(curl -s -b "$TMP/pm.txt" "$BASE/projects" | field "o.projects[0].programId")
-MANAGER=$(curl -s -b "$TMP/pm.txt" "$BASE/projects" | field "o.projects[0].managerId")
-TASK=$(curl -s -b "$TMP/tm.txt" "$BASE/projects/$PROJECT/tasks" | field "o.tasks[0].id")
+# Wake the API up (the first call after a quiet period can be slow), then read the project list.
+curl -s "$BASE/health" > /dev/null
+for attempt in 1 2 3; do
+  curl -s -b "$TMP/pm.txt" "$BASE/projects" -o "$TMP/projects.json"
+  PROJECT=$(field "o.projects[0].id" < "$TMP/projects.json" 2>/dev/null)
+  [ -n "$PROJECT" ] && break
+  echo "Could not read the project list (attempt $attempt of 3), trying again..."
+  sleep 3
+done
+if [ -z "$PROJECT" ]; then
+  echo "Stopping: could not read the project list from $BASE."
+  echo "Is the API running and the database seeded? First part of the reply: $(head -c 200 "$TMP/projects.json")"
+  exit 1
+fi
+PROGRAM=$(field "o.projects[0].programId" < "$TMP/projects.json")
+MANAGER=$(field "o.projects[0].managerId" < "$TMP/projects.json")
+TASK=$(curl -s -b "$TMP/tm.txt" "$BASE/projects/$PROJECT/tasks" | field "o.tasks[0].id" 2>/dev/null)
 START=$(date +%F); END=$(date -d "+30 days" +%F)
 echo "Using project $PROJECT, program $PROGRAM, manager $MANAGER, task $TASK"
 echo
@@ -46,6 +59,7 @@ check "End date before start date is rejected" 400 -b "$TMP/pm.txt" -X POST "$BA
   -d "{\"name\":\"Bad dates\",\"programId\":$PROGRAM,\"managerId\":$MANAGER,\"startDate\":\"$END\",\"plannedEndDate\":\"$START\",\"plannedBudget\":1}"
 check "Unknown program is rejected" 400 -b "$TMP/pm.txt" -X POST "$BASE/projects" -H "$JSON" \
   -d "{\"name\":\"Bad program\",\"programId\":999999,\"managerId\":$MANAGER,\"startDate\":\"$START\",\"plannedEndDate\":\"$END\",\"plannedBudget\":1}"
+check "Malformed JSON is rejected" 400 -b "$TMP/pm.txt" -X POST "$BASE/projects" -H "$JSON" -d '{bad json'
 check "Project Manager can create a task" 201 -b "$TMP/pm.txt" -X POST "$BASE/projects/$PROJECT/tasks" -H "$JSON" \
   -d "{\"title\":\"API check task\",\"dueDate\":\"$END\"}"
 check "Percent complete above 100 is rejected" 400 -b "$TMP/pm.txt" -X POST "$BASE/projects/$PROJECT/tasks" -H "$JSON" \

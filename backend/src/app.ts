@@ -31,8 +31,14 @@ app.use("/api/tasks", tasksRouter)
 app.use("/api/milestones", milestonesRouter)
 app.use("/api", lookupsRouter)
 
-// Catches any unexpected error so the server never crashes or leaks details
+// Catches errors so the server never crashes or leaks details.
+// A badly formed request (for example broken JSON) is the caller's mistake, so it gets a 400, not a 500.
 app.use((err: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
+  const status = typeof err === "object" && err !== null && "status" in err ? Number((err as { status: unknown }).status) : 500
+  if (status >= 400 && status < 500) {
+    res.status(status).json({ error: "Invalid request" })
+    return
+  }
   console.error(err)
   res.status(500).json({ error: "Something went wrong" })
 })
