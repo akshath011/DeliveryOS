@@ -3,6 +3,10 @@ import cors from "cors"
 import helmet from "helmet"
 import cookieParser from "cookie-parser"
 import authRouter from "./routes/auth"
+import projectsRouter from "./routes/projects"
+import tasksRouter from "./routes/tasks"
+import milestonesRouter from "./routes/milestones"
+import lookupsRouter from "./routes/lookups"
 
 const app = express()
 
@@ -11,6 +15,7 @@ app.use(
   cors({
     origin: process.env.CLIENT_ORIGIN,
     credentials: true, // lets the browser send our HttpOnly auth cookie
+    methods: ["GET", "POST", "PATCH", "OPTIONS"],
   })
 )
 app.use(express.json())
@@ -21,6 +26,10 @@ app.get("/api/health", (_req, res) => {
 })
 
 app.use("/api/auth", authRouter)
+app.use("/api/projects", projectsRouter)
+app.use("/api/tasks", tasksRouter)
+app.use("/api/milestones", milestonesRouter)
+app.use("/api", lookupsRouter)
 
 // Catches any unexpected error so the server never crashes or leaks details
 app.use((err: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {

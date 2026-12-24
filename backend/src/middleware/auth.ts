@@ -25,4 +25,5 @@ export function requireRole(...roles: RoleName[]) {
 }
 
 // Rule 1: Admin, Program Manager and Project Manager can create and edit records.
-export const canEdit = requireRole("ADMIN", "PROGRAM_MANAGER", "PROJECT_MANAGER");
+export const EDIT_ROLES: RoleName[] = ["ADMIN", "PROGRAM_MANAGER", "PROJECT_MANAGER"];
+export const canEdit = requireRole(...EDIT_ROLES);
