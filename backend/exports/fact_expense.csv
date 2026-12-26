@@ -1,0 +1,89 @@
+expense_id,project_id,program_id,description,category,amount,expense_date
+353,51,13,"Licences cost, period 1",Travel,108912.13,2026-10-03
+354,51,13,"Vendor services cost, period 2",Travel,76293.82,2026-10-14
+355,51,13,"Training cost, period 3",Vendor services,170234.44,2026-10-25
+356,51,13,"Cloud hosting cost, period 4",Vendor services,91059.15,2026-11-05
+357,51,13,"Training cost, period 5",Training,167662.91,2026-11-17
+358,51,13,"Vendor services cost, period 6",Training,154415.61,2026-11-28
+359,51,13,"Travel cost, period 7",Cloud hosting,100050.07,2026-12-09
+360,51,13,"Labour cost, period 8",Licences,121371.86,2026-12-20
+361,52,13,"Cloud hosting cost, period 1",Travel,275899.4,2026-09-05
+362,52,13,"Travel cost, period 2",Vendor services,283035.76,2026-09-20
+363,52,13,"Training cost, period 3",Cloud hosting,309785.78,2026-10-05
+364,52,13,"Licences cost, period 4",Cloud hosting,264190.56,2026-10-20
+365,52,13,"Licences cost, period 5",Labour,477739.78,2026-11-04
+366,52,13,"Labour cost, period 6",Travel,322852.81,2026-11-19
+367,52,13,"Labour cost, period 7",Training,233932.51,2026-12-04
+368,52,13,"Travel cost, period 8",Labour,332563.38,2026-12-19
+369,53,13,"Training cost, period 1",Licences,57054.18,2026-10-31
+370,53,13,"Licences cost, period 2",Cloud hosting,57593.29,2026-11-07
+371,53,13,"Travel cost, period 3",Vendor services,42508.76,2026-11-15
+372,53,13,"Licences cost, period 4",Travel,34252.32,2026-11-22
+373,53,13,"Cloud hosting cost, period 5",Cloud hosting,38665.26,2026-11-30
+374,53,13,"Vendor services cost, period 6",Training,64772.43,2026-12-07
+375,53,13,"Training cost, period 7",Licences,67312.79,2026-12-15
+376,53,13,"Travel cost, period 8",Labour,65340.96,2026-12-22
+377,54,13,"Training cost, period 1",Travel,191131.66,2026-08-06
+378,54,13,"Cloud hosting cost, period 2",Cloud hosting,165824.47,2026-08-23
+379,54,13,"Training cost, period 3",Travel,115694.82,2026-09-08
+380,54,13,"Labour cost, period 4",Travel,229497.86,2026-09-25
+381,54,13,"Vendor services cost, period 5",Licences,166215.48,2026-10-11
+382,54,13,"Licences cost, period 6",Travel,166347.74,2026-10-28
+383,54,13,"Vendor services cost, period 7",Travel,168231.61,2026-11-13
+384,54,13,"Travel cost, period 8",Travel,177056.37,2026-11-30
+385,55,14,"Labour cost, period 1",Vendor services,57617.52,2026-10-17
+386,55,14,"Vendor services cost, period 2",Travel,86229.69,2026-10-26
+387,55,14,"Training cost, period 3",Cloud hosting,56981.29,2026-11-04
+388,55,14,"Cloud hosting cost, period 4",Travel,104899.86,2026-11-14
+389,55,14,"Licences cost, period 5",Cloud hosting,87389.63,2026-11-23
+390,55,14,"Cloud hosting cost, period 6",Cloud hosting,75085.39,2026-12-03
+391,55,14,"Licences cost, period 7",Vendor services,88827.55,2026-12-12
+392,55,14,"Cloud hosting cost, period 8",Labour,61719.06,2026-12-21
+393,56,14,"Cloud hosting cost, period 1",Cloud hosting,39441.63,2026-11-14
+394,56,14,"Cloud hosting cost, period 2",Cloud hosting,45986.68,2026-11-19
+395,56,14,"Licences cost, period 3",Vendor services,28208.53,2026-11-25
+396,56,14,"Cloud hosting cost, period 4",Vendor services,37129.63,2026-12-01
+397,56,14,"Labour cost, period 5",Cloud hosting,34505.63,2026-12-06
+398,56,14,"Travel cost, period 6",Travel,32620.44,2026-12-12
+399,56,14,"Cloud hosting cost, period 7",Licences,22146.67,2026-12-18
+400,56,14,"Travel cost, period 8",Travel,44960.79,2026-12-23
+401,57,14,"Training cost, period 1",Cloud hosting,109879.19,2026-09-23
+402,57,14,"Travel cost, period 2",Vendor services,172531.16,2026-10-06
+403,57,14,"Cloud hosting cost, period 3",Labour,214066.16,2026-10-18
+404,57,14,"Vendor services cost, period 4",Travel,243113.14,2026-10-31
+405,57,14,"Cloud hosting cost, period 5",Vendor services,189590.69,2026-11-12
+406,57,14,"Travel cost, period 6",Cloud hosting,172271.82,2026-11-25
+407,57,14,"Labour cost, period 7",Travel,227602.83,2026-12-07
+408,57,14,"Cloud hosting cost, period 8",Labour,165945.01,2026-12-20
+409,58,14,"Licences cost, period 1",Vendor services,78610.42,2026-08-24
+410,58,14,"Training cost, period 2",Vendor services,82311.69,2026-09-05
+411,58,14,"Travel cost, period 3",Travel,83807,2026-09-17
+412,58,14,"Vendor services cost, period 4",Labour,70803.89,2026-09-29
+413,58,14,"Vendor services cost, period 5",Licences,111785.03,2026-10-12
+414,58,14,"Labour cost, period 6",Travel,89921.77,2026-10-24
+415,58,14,"Labour cost, period 7",Cloud hosting,82221.58,2026-11-05
+416,58,14,"Licences cost, period 8",Travel,79538.62,2026-11-17
+417,59,15,"Training cost, period 1",Travel,255519.65,2026-09-14
+418,59,15,"Travel cost, period 2",Travel,286353.51,2026-09-28
+419,59,15,"Training cost, period 3",Licences,385373.98,2026-10-11
+420,59,15,"Travel cost, period 4",Cloud hosting,338122.58,2026-10-25
+421,59,15,"Travel cost, period 5",Licences,262141.82,2026-11-08
+422,59,15,"Licences cost, period 6",Licences,187548.31,2026-11-22
+423,59,15,"Travel cost, period 7",Vendor services,234789.64,2026-12-05
+424,59,15,"Travel cost, period 8",Vendor services,283996.67,2026-12-19
+425,60,15,"Travel cost, period 1",Licences,18584.48,2026-11-28
+426,60,15,"Licences cost, period 2",Travel,9857.98,2026-12-02
+427,60,15,"Vendor services cost, period 3",Licences,19805.86,2026-12-05
+428,60,15,"Cloud hosting cost, period 4",Cloud hosting,21100.45,2026-12-09
+429,60,15,"Licences cost, period 5",Vendor services,17676.87,2026-12-13
+430,60,15,"Training cost, period 6",Licences,14096.33,2026-12-17
+431,60,15,"Licences cost, period 7",Vendor services,18100.03,2026-12-20
+432,60,15,"Labour cost, period 8",Travel,18902.98,2026-12-24
+433,62,15,"Training cost, period 1",Licences,109962.11,2026-10-12
+434,62,15,"Travel cost, period 2",Labour,76229.67,2026-10-22
+435,62,15,"Cloud hosting cost, period 3",Training,125681.46,2026-11-01
+436,62,15,"Licences cost, period 4",Training,117857.15,2026-11-11
+437,62,15,"Licences cost, period 5",Labour,73489.99,2026-11-21
+438,62,15,"Labour cost, period 6",Licences,108103.75,2026-12-01
+439,62,15,"Vendor services cost, period 7",Vendor services,63798.4,2026-12-11
+440,62,15,"Labour cost, period 8",Cloud hosting,84877.46,2026-12-21

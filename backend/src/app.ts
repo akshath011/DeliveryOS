@@ -7,6 +7,7 @@ import projectsRouter from "./routes/projects"
 import tasksRouter from "./routes/tasks"
 import milestonesRouter from "./routes/milestones"
 import lookupsRouter from "./routes/lookups"
+import dashboardsRouter from "./routes/dashboards"
 
 const app = express()
 
@@ -29,6 +30,7 @@ app.use("/api/auth", authRouter)
 app.use("/api/projects", projectsRouter)
 app.use("/api/tasks", tasksRouter)
 app.use("/api/milestones", milestonesRouter)
+app.use("/api/dashboards", dashboardsRouter)
 app.use("/api", lookupsRouter)
 
 // Catches errors so the server never crashes or leaks details.

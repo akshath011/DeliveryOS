@@ -1,0 +1,49 @@
+milestone_id,project_id,milestone_name,target_date,achieved_date,status,is_missed,is_upcoming
+196,51,Kick-off complete,2026-10-27,2026-11-01,ACHIEVED,false,false
+197,51,Design approved,2026-11-26,,PENDING,true,false
+198,51,Build complete,2026-12-26,,PENDING,false,true
+199,51,Go-live,2027-01-25,,PENDING,false,true
+200,52,Kick-off complete,2026-09-25,2026-09-27,ACHIEVED,false,false
+201,52,Design approved,2026-10-22,2026-10-22,ACHIEVED,false,false
+202,52,Build complete,2026-11-19,,PENDING,true,false
+203,52,Go-live,2026-12-16,,PENDING,true,false
+204,53,Kick-off complete,2026-11-26,2026-11-28,ACHIEVED,false,false
+205,53,Design approved,2026-12-26,,PENDING,false,true
+206,53,Build complete,2027-01-25,,PENDING,false,true
+207,53,Go-live,2027-02-24,,PENDING,false,false
+208,54,Kick-off complete,2026-08-31,2026-08-31,ACHIEVED,false,false
+209,54,Design approved,2026-10-02,2026-10-02,ACHIEVED,false,false
+210,54,Build complete,2026-11-04,2026-11-02,ACHIEVED,false,false
+211,54,Go-live,2026-12-06,2026-12-08,ACHIEVED,false,false
+212,55,Kick-off complete,2026-11-11,2026-11-15,ACHIEVED,false,false
+213,55,Design approved,2026-12-11,2026-12-17,ACHIEVED,false,false
+214,55,Build complete,2027-01-10,,PENDING,false,true
+215,55,Go-live,2027-02-09,,PENDING,false,false
+216,56,Kick-off complete,2026-12-11,2026-12-10,ACHIEVED,false,false
+217,56,Design approved,2027-01-10,,PENDING,false,true
+218,56,Build complete,2027-02-09,,PENDING,false,false
+219,56,Go-live,2027-03-11,,PENDING,false,false
+220,57,Kick-off complete,2026-10-11,2026-10-13,ACHIEVED,false,false
+221,57,Design approved,2026-11-04,2026-11-09,ACHIEVED,false,false
+222,57,Build complete,2026-11-27,2026-11-28,ACHIEVED,false,false
+223,57,Go-live,2026-12-21,,PENDING,true,false
+224,58,Kick-off complete,2026-09-12,2026-09-15,ACHIEVED,false,false
+225,58,Design approved,2026-10-07,2026-10-10,ACHIEVED,false,false
+226,58,Build complete,2026-11-01,2026-10-31,ACHIEVED,false,false
+227,58,Go-live,2026-11-26,2026-11-23,ACHIEVED,false,false
+228,59,Kick-off complete,2026-10-10,2026-10-14,ACHIEVED,false,false
+229,59,Design approved,2026-11-11,,PENDING,true,false
+230,59,Build complete,2026-12-14,,PENDING,true,false
+231,59,Go-live,2027-01-15,,PENDING,false,true
+232,60,Kick-off complete,2026-12-26,,PENDING,false,true
+233,60,Design approved,2027-01-25,,PENDING,false,true
+234,60,Build complete,2027-02-24,,PENDING,false,false
+235,60,Go-live,2027-03-26,,PENDING,false,false
+236,61,Kick-off complete,2027-01-28,,PENDING,false,false
+237,61,Design approved,2027-02-19,,PENDING,false,false
+238,61,Build complete,2027-03-14,,PENDING,false,false
+239,61,Go-live,2027-04-05,,PENDING,false,false
+240,62,Kick-off complete,2026-10-30,,PENDING,true,false
+241,62,Design approved,2026-11-21,2026-11-27,ACHIEVED,false,false
+242,62,Build complete,2026-12-14,2026-12-16,ACHIEVED,false,false
+243,62,Go-live,2027-01-05,,PENDING,false,true

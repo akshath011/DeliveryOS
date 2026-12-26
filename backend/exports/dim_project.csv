@@ -1,0 +1,13 @@
+project_id,project_name,program_id,program_name,manager_id,manager_name,status,start_date,planned_end_date,actual_end_date,planned_budget
+51,Mobile App Revamp,13,Digital Banking Modernisation,105,Priya Sharma,ACTIVE,2026-09-27,2027-01-25,,1200000
+52,Payments Gateway Upgrade,13,Digital Banking Modernisation,105,Priya Sharma,ACTIVE,2026-08-28,2026-12-16,,2000000
+53,KYC Automation,13,Digital Banking Modernisation,106,Arjun Mehta,ACTIVE,2026-10-27,2027-02-24,,900000
+54,Core Banking API Layer,13,Digital Banking Modernisation,106,Arjun Mehta,COMPLETED,2026-07-29,2026-12-06,2026-12-08,1500000
+55,Customer Portal 2.0,14,Customer Experience Platform,107,Kavya Reddy,ACTIVE,2026-10-12,2027-02-09,,1100000
+56,Support Chatbot,14,Customer Experience Platform,107,Kavya Reddy,ACTIVE,2026-11-11,2027-03-11,,800000
+57,Loyalty Rewards Engine,14,Customer Experience Platform,108,Sanjay Kulkarni,ACTIVE,2026-09-17,2026-12-21,,1300000
+58,Feedback Analytics,14,Customer Experience Platform,108,Sanjay Kulkarni,COMPLETED,2026-08-18,2026-11-26,2026-11-23,700000
+59,Data Warehouse Migration,15,Data & Analytics Foundation,109,Divya Menon,ACTIVE,2026-09-07,2027-01-15,,2200000
+60,Reporting Self-Service,15,Data & Analytics Foundation,109,Divya Menon,ACTIVE,2026-11-26,2027-03-26,,650000
+61,Data Quality Framework,15,Data & Analytics Foundation,110,Imran Shaikh,PLANNED,2027-01-05,2027-04-05,,500000
+62,Master Data Management,15,Data & Analytics Foundation,110,Imran Shaikh,ON_HOLD,2026-10-07,2027-01-05,,950000

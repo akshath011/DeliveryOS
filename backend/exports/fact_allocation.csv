@@ -1,0 +1,43 @@
+allocation_id,employee_id,employee_name,department_id,department_name,project_id,allocation_percent,start_date,end_date,is_current
+169,105,Priya Sharma,21,Engineering,51,48,2026-10-27,2027-02-24,true
+170,105,Priya Sharma,21,Engineering,55,32,2026-10-27,2027-02-24,true
+171,106,Arjun Mehta,21,Engineering,52,42,2026-10-27,2027-02-24,true
+172,106,Arjun Mehta,21,Engineering,56,28,2026-10-27,2027-02-24,true
+173,107,Kavya Reddy,24,Design,53,54,2026-10-27,2027-02-24,true
+174,107,Kavya Reddy,24,Design,57,36,2026-10-27,2027-02-24,true
+175,108,Sanjay Kulkarni,21,Engineering,55,36,2026-10-27,2027-02-24,true
+176,108,Sanjay Kulkarni,21,Engineering,59,24,2026-10-27,2027-02-24,true
+177,109,Divya Menon,23,Data & Analytics,56,45,2026-10-27,2027-02-24,true
+178,109,Divya Menon,23,Data & Analytics,60,30,2026-10-27,2027-02-24,true
+179,110,Imran Shaikh,23,Data & Analytics,57,51,2026-10-27,2027-02-24,true
+180,110,Imran Shaikh,23,Data & Analytics,51,34,2026-10-27,2027-02-24,true
+181,111,Rahul Verma,21,Engineering,59,66,2026-10-27,2027-02-24,true
+182,111,Rahul Verma,21,Engineering,52,44,2026-10-27,2027-02-24,true
+183,112,Sneha Patil,21,Engineering,60,57,2026-10-27,2027-02-24,true
+184,112,Sneha Patil,21,Engineering,53,38,2026-10-27,2027-02-24,true
+185,113,Karthik Subramanian,21,Engineering,51,72,2026-10-27,2027-02-24,true
+186,113,Karthik Subramanian,21,Engineering,55,48,2026-10-27,2027-02-24,true
+187,114,Neha Gupta,21,Engineering,52,60,2026-10-27,2027-02-24,true
+188,114,Neha Gupta,21,Engineering,56,40,2026-10-27,2027-02-24,true
+189,115,Aditya Joshi,21,Engineering,53,33,2026-10-27,2027-02-24,true
+190,115,Aditya Joshi,21,Engineering,57,22,2026-10-27,2027-02-24,true
+191,116,Pooja Bhat,22,Quality Assurance,55,24,2026-10-27,2027-02-24,true
+192,116,Pooja Bhat,22,Quality Assurance,59,16,2026-10-27,2027-02-24,true
+193,117,Manoj Kumar,22,Quality Assurance,56,51,2026-10-27,2027-02-24,true
+194,117,Manoj Kumar,22,Quality Assurance,60,34,2026-10-27,2027-02-24,true
+195,118,Ritu Singh,22,Quality Assurance,57,63,2026-10-27,2027-02-24,true
+196,118,Ritu Singh,22,Quality Assurance,51,42,2026-10-27,2027-02-24,true
+197,119,Harsh Vardhan,23,Data & Analytics,59,42,2026-10-27,2027-02-24,true
+198,119,Harsh Vardhan,23,Data & Analytics,52,28,2026-10-27,2027-02-24,true
+199,120,Lakshmi Narayan,23,Data & Analytics,60,18,2026-10-27,2027-02-24,true
+200,120,Lakshmi Narayan,23,Data & Analytics,53,12,2026-10-27,2027-02-24,true
+201,121,Faizan Ali,23,Data & Analytics,51,54,2026-10-27,2027-02-24,true
+202,121,Faizan Ali,23,Data & Analytics,55,36,2026-10-27,2027-02-24,true
+203,122,Tanvi Shah,23,Data & Analytics,52,69,2026-10-27,2027-02-24,true
+204,122,Tanvi Shah,23,Data & Analytics,56,46,2026-10-27,2027-02-24,true
+205,123,Gaurav Mishra,24,Design,53,39,2026-10-27,2027-02-24,true
+206,123,Gaurav Mishra,24,Design,57,26,2026-10-27,2027-02-24,true
+207,124,Shruti Hegde,24,Design,55,30,2026-10-27,2027-02-24,true
+208,124,Shruti Hegde,24,Design,59,20,2026-10-27,2027-02-24,true
+209,125,Naveen Gowda,24,Design,56,48,2026-10-27,2027-02-24,true
+210,125,Naveen Gowda,24,Design,60,32,2026-10-27,2027-02-24,true
