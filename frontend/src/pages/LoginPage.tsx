@@ -20,7 +20,7 @@ export default function LoginPage() {
   const [error, setError] = useState("")
   const [busy, setBusy] = useState(false)
 
-  if (user) return <Navigate to="/projects" replace />
+  if (user) return <Navigate to="/dashboards/executive" replace />
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault()
@@ -28,7 +28,7 @@ export default function LoginPage() {
     setBusy(true)
     try {
       await login(email, password)
-      navigate("/projects")
+      navigate("/dashboards/executive")
     } catch (err) {
       setError(errorMessage(err))
     } finally {

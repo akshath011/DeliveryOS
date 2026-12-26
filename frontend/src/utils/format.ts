@@ -36,3 +36,13 @@ export const projectStatusLabel: Record<ProjectStatus, string> = {
 export const taskStatusLabel: Record<TaskStatus, string> = {
   TODO: "To do", IN_PROGRESS: "In progress", DONE: "Done",
 }
+
+export const formatPct = (value: number | null | undefined, digits = 1) =>
+  value === null || value === undefined ? "-" : `${value.toFixed(digits)}%`
+
+// Shows a sign so a gap to plan is easy to read: +3.2 or -12.5
+export const formatSigned = (value: number | null | undefined, digits = 1) =>
+  value === null || value === undefined ? "-" : `${value > 0 ? "+" : ""}${value.toFixed(digits)}`
+
+export const formatCompactMoney = (value: number) =>
+  new Intl.NumberFormat("en-IN", { notation: "compact", maximumFractionDigits: 1 }).format(value)

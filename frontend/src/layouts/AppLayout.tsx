@@ -19,12 +19,20 @@ export default function AppLayout() {
           <div className="flex items-center gap-6">
             <span className="text-lg font-bold text-blue-900">DeliveryOS</span>
             <nav className="flex gap-4 text-sm">
-              <NavLink
-                to="/projects"
-                className={({ isActive }) => (isActive ? "font-semibold text-blue-800" : "text-slate-600 hover:text-slate-900")}
-              >
-                Projects
-              </NavLink>
+              {[
+                { to: "/dashboards/executive", label: "Executive Portfolio" },
+                { to: "/dashboards/delivery", label: "Delivery & Risk" },
+                { to: "/dashboards/resources", label: "Resource & Financial" },
+                { to: "/projects", label: "Projects" },
+              ].map((item) => (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  className={({ isActive }) => (isActive ? "font-semibold text-blue-800" : "text-slate-600 hover:text-slate-900")}
+                >
+                  {item.label}
+                </NavLink>
+              ))}
             </nav>
           </div>
           <div className="flex items-center gap-3 text-sm">
