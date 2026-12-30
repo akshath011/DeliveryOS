@@ -126,4 +126,3 @@ Demo dates are generated relative to the day you run `npm run seed`, so run it a
 
 ---
 
-*Author: Akshath P. All names, projects and figures in the demo are fictional.*
