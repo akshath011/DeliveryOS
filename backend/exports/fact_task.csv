@@ -1,121 +1,121 @@
 task_id,project_id,title,assignee_id,assignee_name,status,percent_complete,start_date,due_date,completed_date,is_overdue,is_delayed,days_overdue
-484,51,Requirements and scope sign-off,111,Rahul Verma,DONE,100,2026-09-27,2026-10-09,2026-10-15,false,true,0
-485,51,Solution design,112,Sneha Patil,DONE,100,2026-10-09,2026-10-21,2026-10-23,false,true,0
-486,51,Environment set-up,113,Karthik Subramanian,IN_PROGRESS,72,2026-10-21,2026-11-02,,true,true,54
-487,51,"Core build, phase 1",114,Neha Gupta,DONE,100,2026-11-02,2026-11-14,2026-11-15,false,true,0
-488,51,"Core build, phase 2",115,Aditya Joshi,DONE,100,2026-11-14,2026-11-26,2026-11-26,false,false,0
-489,51,Integration,116,Pooja Bhat,DONE,100,2026-11-26,2026-12-08,2026-12-12,false,true,0
-490,51,System testing,117,Manoj Kumar,IN_PROGRESS,57,2026-12-08,2026-12-20,,true,true,6
-491,51,User acceptance testing,118,Ritu Singh,IN_PROGRESS,20,2026-12-20,2027-01-01,,false,false,0
-492,51,Training and documentation,119,Harsh Vardhan,TODO,0,2027-01-01,2027-01-13,,false,false,0
-493,51,Go-live and handover,120,Lakshmi Narayan,TODO,0,2027-01-13,2027-01-25,,false,false,0
-494,52,Requirements and scope sign-off,114,Neha Gupta,DONE,100,2026-08-28,2026-09-08,2026-09-06,false,false,0
-495,52,Solution design,115,Aditya Joshi,DONE,100,2026-09-08,2026-09-19,2026-09-23,false,true,0
-496,52,Environment set-up,116,Pooja Bhat,IN_PROGRESS,39,2026-09-19,2026-09-30,,true,true,87
-497,52,"Core build, phase 1",117,Manoj Kumar,IN_PROGRESS,79,2026-09-30,2026-10-11,,true,true,76
-498,52,"Core build, phase 2",118,Ritu Singh,DONE,100,2026-10-11,2026-10-22,2026-10-21,false,false,0
-499,52,Integration,119,Harsh Vardhan,IN_PROGRESS,35,2026-10-22,2026-11-02,,true,true,54
-500,52,System testing,120,Lakshmi Narayan,IN_PROGRESS,56,2026-11-02,2026-11-13,,true,true,43
-501,52,User acceptance testing,121,Faizan Ali,DONE,100,2026-11-13,2026-11-24,2026-11-22,false,false,0
-502,52,Training and documentation,122,Tanvi Shah,IN_PROGRESS,72,2026-11-24,2026-12-05,,true,true,21
-503,52,Go-live and handover,123,Gaurav Mishra,DONE,100,2026-12-05,2026-12-16,2026-12-14,false,false,0
-504,53,Requirements and scope sign-off,117,Manoj Kumar,DONE,100,2026-10-27,2026-11-08,2026-11-11,false,true,0
-505,53,Solution design,118,Ritu Singh,DONE,100,2026-11-08,2026-11-20,2026-11-23,false,true,0
-506,53,Environment set-up,119,Harsh Vardhan,DONE,100,2026-11-20,2026-12-02,2026-12-01,false,false,0
-507,53,"Core build, phase 1",120,Lakshmi Narayan,IN_PROGRESS,43,2026-12-02,2026-12-14,,true,true,12
-508,53,"Core build, phase 2",121,Faizan Ali,IN_PROGRESS,39,2026-12-14,2026-12-26,,false,false,0
-509,53,Integration,122,Tanvi Shah,IN_PROGRESS,54,2026-12-26,2027-01-07,,false,false,0
-510,53,System testing,123,Gaurav Mishra,TODO,0,2027-01-07,2027-01-19,,false,false,0
-511,53,User acceptance testing,124,Shruti Hegde,TODO,0,2027-01-19,2027-01-31,,false,false,0
-512,53,Training and documentation,125,Naveen Gowda,TODO,0,2027-01-31,2027-02-12,,false,false,0
-513,53,Go-live and handover,111,Rahul Verma,TODO,0,2027-02-12,2027-02-24,,false,false,0
-514,54,Requirements and scope sign-off,120,Lakshmi Narayan,DONE,100,2026-07-29,2026-08-11,2026-08-13,false,true,0
-515,54,Solution design,121,Faizan Ali,DONE,100,2026-08-11,2026-08-24,2026-08-25,false,true,0
-516,54,Environment set-up,122,Tanvi Shah,DONE,100,2026-08-24,2026-09-06,2026-09-08,false,true,0
-517,54,"Core build, phase 1",123,Gaurav Mishra,DONE,100,2026-09-06,2026-09-19,2026-09-22,false,true,0
-518,54,"Core build, phase 2",124,Shruti Hegde,DONE,100,2026-09-19,2026-10-02,2026-10-02,false,false,0
-519,54,Integration,125,Naveen Gowda,DONE,100,2026-10-02,2026-10-15,2026-10-15,false,false,0
-520,54,System testing,111,Rahul Verma,DONE,100,2026-10-15,2026-10-28,2026-10-28,false,false,0
-521,54,User acceptance testing,112,Sneha Patil,DONE,100,2026-10-28,2026-11-10,2026-11-09,false,false,0
-522,54,Training and documentation,113,Karthik Subramanian,DONE,100,2026-11-10,2026-11-23,2026-11-22,false,false,0
-523,54,Go-live and handover,114,Neha Gupta,DONE,100,2026-11-23,2026-12-06,2026-12-04,false,false,0
-524,55,Requirements and scope sign-off,123,Gaurav Mishra,DONE,100,2026-10-12,2026-10-24,2026-10-27,false,true,0
-525,55,Solution design,124,Shruti Hegde,DONE,100,2026-10-24,2026-11-05,2026-11-08,false,true,0
-526,55,Environment set-up,125,Naveen Gowda,DONE,100,2026-11-05,2026-11-17,2026-11-15,false,false,0
-527,55,"Core build, phase 1",111,Rahul Verma,DONE,100,2026-11-17,2026-11-29,2026-12-05,false,true,0
-528,55,"Core build, phase 2",112,Sneha Patil,DONE,100,2026-11-29,2026-12-11,2026-12-11,false,false,0
-529,55,Integration,113,Karthik Subramanian,DONE,100,2026-12-11,2026-12-23,2026-12-26,false,true,0
-530,55,System testing,114,Neha Gupta,IN_PROGRESS,51,2026-12-23,2027-01-04,,false,false,0
-531,55,User acceptance testing,115,Aditya Joshi,TODO,0,2027-01-04,2027-01-16,,false,false,0
-532,55,Training and documentation,116,Pooja Bhat,TODO,0,2027-01-16,2027-01-28,,false,false,0
-533,55,Go-live and handover,117,Manoj Kumar,TODO,0,2027-01-28,2027-02-09,,false,false,0
-534,56,Requirements and scope sign-off,111,Rahul Verma,DONE,100,2026-11-11,2026-11-23,2026-11-22,false,false,0
-535,56,Solution design,112,Sneha Patil,DONE,100,2026-11-23,2026-12-05,2026-12-13,false,true,0
-536,56,Environment set-up,113,Karthik Subramanian,DONE,100,2026-12-05,2026-12-17,2026-12-17,false,false,0
-537,56,"Core build, phase 1",114,Neha Gupta,IN_PROGRESS,43,2026-12-17,2026-12-29,,false,false,0
-538,56,"Core build, phase 2",115,Aditya Joshi,TODO,0,2026-12-29,2027-01-10,,false,false,0
-539,56,Integration,116,Pooja Bhat,TODO,0,2027-01-10,2027-01-22,,false,false,0
-540,56,System testing,117,Manoj Kumar,TODO,0,2027-01-22,2027-02-03,,false,false,0
-541,56,User acceptance testing,118,Ritu Singh,TODO,0,2027-02-03,2027-02-15,,false,false,0
-542,56,Training and documentation,119,Harsh Vardhan,TODO,0,2027-02-15,2027-02-27,,false,false,0
-543,56,Go-live and handover,120,Lakshmi Narayan,TODO,0,2027-02-27,2027-03-11,,false,false,0
-544,57,Requirements and scope sign-off,114,Neha Gupta,DONE,100,2026-09-17,2026-09-27,2026-09-26,false,false,0
-545,57,Solution design,115,Aditya Joshi,DONE,100,2026-09-27,2026-10-06,2026-10-04,false,false,0
-546,57,Environment set-up,116,Pooja Bhat,IN_PROGRESS,67,2026-10-06,2026-10-16,,true,true,71
-547,57,"Core build, phase 1",117,Manoj Kumar,DONE,100,2026-10-16,2026-10-25,2026-10-24,false,false,0
-548,57,"Core build, phase 2",118,Ritu Singh,DONE,100,2026-10-25,2026-11-04,2026-11-06,false,true,0
-549,57,Integration,119,Harsh Vardhan,IN_PROGRESS,51,2026-11-04,2026-11-13,,true,true,43
-550,57,System testing,120,Lakshmi Narayan,IN_PROGRESS,69,2026-11-13,2026-11-23,,true,true,33
-551,57,User acceptance testing,121,Faizan Ali,IN_PROGRESS,40,2026-11-23,2026-12-02,,true,true,24
-552,57,Training and documentation,122,Tanvi Shah,DONE,100,2026-12-02,2026-12-12,2026-12-11,false,false,0
-553,57,Go-live and handover,123,Gaurav Mishra,DONE,100,2026-12-12,2026-12-21,2026-12-19,false,false,0
-554,58,Requirements and scope sign-off,117,Manoj Kumar,DONE,100,2026-08-18,2026-08-28,2026-08-30,false,true,0
-555,58,Solution design,118,Ritu Singh,DONE,100,2026-08-28,2026-09-07,2026-09-10,false,true,0
-556,58,Environment set-up,119,Harsh Vardhan,DONE,100,2026-09-07,2026-09-17,2026-09-21,false,true,0
-557,58,"Core build, phase 1",120,Lakshmi Narayan,DONE,100,2026-09-17,2026-09-27,2026-09-25,false,false,0
-558,58,"Core build, phase 2",121,Faizan Ali,DONE,100,2026-09-27,2026-10-07,2026-10-07,false,false,0
-559,58,Integration,122,Tanvi Shah,DONE,100,2026-10-07,2026-10-17,2026-10-15,false,false,0
-560,58,System testing,123,Gaurav Mishra,DONE,100,2026-10-17,2026-10-27,2026-10-25,false,false,0
-561,58,User acceptance testing,124,Shruti Hegde,DONE,100,2026-10-27,2026-11-06,2026-11-04,false,false,0
-562,58,Training and documentation,125,Naveen Gowda,DONE,100,2026-11-06,2026-11-16,2026-11-16,false,false,0
-563,58,Go-live and handover,111,Rahul Verma,DONE,100,2026-11-16,2026-11-26,2026-11-23,false,false,0
-564,59,Requirements and scope sign-off,120,Lakshmi Narayan,DONE,100,2026-09-07,2026-09-20,2026-09-28,false,true,0
-565,59,Solution design,121,Faizan Ali,IN_PROGRESS,46,2026-09-20,2026-10-03,,true,true,84
-566,59,Environment set-up,122,Tanvi Shah,DONE,100,2026-10-03,2026-10-16,2026-10-15,false,false,0
-567,59,"Core build, phase 1",123,Gaurav Mishra,DONE,100,2026-10-16,2026-10-29,2026-10-27,false,false,0
-568,59,"Core build, phase 2",124,Shruti Hegde,DONE,100,2026-10-29,2026-11-11,2026-11-10,false,false,0
-569,59,Integration,125,Naveen Gowda,IN_PROGRESS,49,2026-11-11,2026-11-24,,true,true,32
-570,59,System testing,111,Rahul Verma,IN_PROGRESS,46,2026-11-24,2026-12-07,,true,true,19
-571,59,User acceptance testing,112,Sneha Patil,IN_PROGRESS,82,2026-12-07,2026-12-20,,true,true,6
-572,59,Training and documentation,113,Karthik Subramanian,TODO,0,2026-12-20,2027-01-02,,false,false,0
-573,59,Go-live and handover,114,Neha Gupta,TODO,0,2027-01-02,2027-01-15,,false,false,0
-574,60,Requirements and scope sign-off,123,Gaurav Mishra,DONE,100,2026-11-26,2026-12-08,2026-12-09,false,true,0
-575,60,Solution design,124,Shruti Hegde,DONE,100,2026-12-08,2026-12-20,2026-12-26,false,true,0
-576,60,Environment set-up,125,Naveen Gowda,TODO,0,2026-12-20,2027-01-01,,false,false,0
-577,60,"Core build, phase 1",111,Rahul Verma,TODO,0,2027-01-01,2027-01-13,,false,false,0
-578,60,"Core build, phase 2",112,Sneha Patil,TODO,0,2027-01-13,2027-01-25,,false,false,0
-579,60,Integration,113,Karthik Subramanian,TODO,0,2027-01-25,2027-02-06,,false,false,0
-580,60,System testing,114,Neha Gupta,TODO,0,2027-02-06,2027-02-18,,false,false,0
-581,60,User acceptance testing,115,Aditya Joshi,TODO,0,2027-02-18,2027-03-02,,false,false,0
-582,60,Training and documentation,116,Pooja Bhat,TODO,0,2027-03-02,2027-03-14,,false,false,0
-583,60,Go-live and handover,117,Manoj Kumar,TODO,0,2027-03-14,2027-03-26,,false,false,0
-584,61,Requirements and scope sign-off,111,Rahul Verma,TODO,0,2027-01-05,2027-01-14,,false,false,0
-585,61,Solution design,112,Sneha Patil,TODO,0,2027-01-14,2027-01-23,,false,false,0
-586,61,Environment set-up,113,Karthik Subramanian,TODO,0,2027-01-23,2027-02-01,,false,false,0
-587,61,"Core build, phase 1",114,Neha Gupta,TODO,0,2027-02-01,2027-02-10,,false,false,0
-588,61,"Core build, phase 2",115,Aditya Joshi,TODO,0,2027-02-10,2027-02-19,,false,false,0
-589,61,Integration,116,Pooja Bhat,TODO,0,2027-02-19,2027-02-28,,false,false,0
-590,61,System testing,117,Manoj Kumar,TODO,0,2027-02-28,2027-03-09,,false,false,0
-591,61,User acceptance testing,118,Ritu Singh,TODO,0,2027-03-09,2027-03-18,,false,false,0
-592,61,Training and documentation,119,Harsh Vardhan,TODO,0,2027-03-18,2027-03-27,,false,false,0
-593,61,Go-live and handover,120,Lakshmi Narayan,TODO,0,2027-03-27,2027-04-05,,false,false,0
-594,62,Requirements and scope sign-off,114,Neha Gupta,DONE,100,2026-10-07,2026-10-16,2026-10-22,false,true,0
-595,62,Solution design,115,Aditya Joshi,DONE,100,2026-10-16,2026-10-25,2026-10-24,false,false,0
-596,62,Environment set-up,116,Pooja Bhat,IN_PROGRESS,48,2026-10-25,2026-11-03,,true,true,53
-597,62,"Core build, phase 1",117,Manoj Kumar,IN_PROGRESS,83,2026-11-03,2026-11-12,,true,true,44
-598,62,"Core build, phase 2",118,Ritu Singh,DONE,100,2026-11-12,2026-11-21,2026-11-20,false,false,0
-599,62,Integration,119,Harsh Vardhan,DONE,100,2026-11-21,2026-11-30,2026-12-03,false,true,0
-600,62,System testing,120,Lakshmi Narayan,DONE,100,2026-11-30,2026-12-09,2026-12-07,false,false,0
-601,62,User acceptance testing,121,Faizan Ali,DONE,100,2026-12-09,2026-12-18,2026-12-16,false,false,0
-602,62,Training and documentation,122,Tanvi Shah,IN_PROGRESS,27,2026-12-18,2026-12-27,,false,false,0
-603,62,Go-live and handover,123,Gaurav Mishra,TODO,0,2026-12-27,2027-01-05,,false,false,0
+964,99,Requirements and scope sign-off,211,Rahul Verma,DONE,100,2026-10-01,2026-10-13,2026-10-19,false,true,0
+965,99,Solution design,212,Sneha Patil,DONE,100,2026-10-13,2026-10-25,2026-10-27,false,true,0
+966,99,Environment set-up,213,Karthik Subramanian,IN_PROGRESS,72,2026-10-25,2026-11-06,,true,true,54
+967,99,"Core build, phase 1",214,Neha Gupta,DONE,100,2026-11-06,2026-11-18,2026-11-19,false,true,0
+968,99,"Core build, phase 2",215,Aditya Joshi,DONE,100,2026-11-18,2026-11-30,2026-11-30,false,false,0
+969,99,Integration,216,Pooja Bhat,DONE,100,2026-11-30,2026-12-12,2026-12-16,false,true,0
+970,99,System testing,217,Manoj Kumar,IN_PROGRESS,57,2026-12-12,2026-12-24,,true,true,6
+971,99,User acceptance testing,218,Ritu Singh,IN_PROGRESS,20,2026-12-24,2027-01-05,,false,false,0
+972,99,Training and documentation,219,Harsh Vardhan,TODO,0,2027-01-05,2027-01-17,,false,false,0
+973,99,Go-live and handover,220,Lakshmi Narayan,TODO,0,2027-01-17,2027-01-29,,false,false,0
+974,100,Requirements and scope sign-off,214,Neha Gupta,DONE,100,2026-09-01,2026-09-12,2026-09-10,false,false,0
+975,100,Solution design,215,Aditya Joshi,DONE,100,2026-09-12,2026-09-23,2026-09-27,false,true,0
+976,100,Environment set-up,216,Pooja Bhat,IN_PROGRESS,39,2026-09-23,2026-10-04,,true,true,87
+977,100,"Core build, phase 1",217,Manoj Kumar,IN_PROGRESS,79,2026-10-04,2026-10-15,,true,true,76
+978,100,"Core build, phase 2",218,Ritu Singh,DONE,100,2026-10-15,2026-10-26,2026-10-25,false,false,0
+979,100,Integration,219,Harsh Vardhan,IN_PROGRESS,35,2026-10-26,2026-11-06,,true,true,54
+980,100,System testing,220,Lakshmi Narayan,IN_PROGRESS,56,2026-11-06,2026-11-17,,true,true,43
+981,100,User acceptance testing,221,Faizan Ali,DONE,100,2026-11-17,2026-11-28,2026-11-26,false,false,0
+982,100,Training and documentation,222,Tanvi Shah,IN_PROGRESS,72,2026-11-28,2026-12-09,,true,true,21
+983,100,Go-live and handover,223,Gaurav Mishra,DONE,100,2026-12-09,2026-12-20,2026-12-18,false,false,0
+984,101,Requirements and scope sign-off,217,Manoj Kumar,DONE,100,2026-10-31,2026-11-12,2026-11-15,false,true,0
+985,101,Solution design,218,Ritu Singh,DONE,100,2026-11-12,2026-11-24,2026-11-27,false,true,0
+986,101,Environment set-up,219,Harsh Vardhan,DONE,100,2026-11-24,2026-12-06,2026-12-05,false,false,0
+987,101,"Core build, phase 1",220,Lakshmi Narayan,IN_PROGRESS,43,2026-12-06,2026-12-18,,true,true,12
+988,101,"Core build, phase 2",221,Faizan Ali,IN_PROGRESS,39,2026-12-18,2026-12-30,,false,false,0
+989,101,Integration,222,Tanvi Shah,IN_PROGRESS,54,2026-12-30,2027-01-11,,false,false,0
+990,101,System testing,223,Gaurav Mishra,TODO,0,2027-01-11,2027-01-23,,false,false,0
+991,101,User acceptance testing,224,Shruti Hegde,TODO,0,2027-01-23,2027-02-04,,false,false,0
+992,101,Training and documentation,225,Naveen Gowda,TODO,0,2027-02-04,2027-02-16,,false,false,0
+993,101,Go-live and handover,211,Rahul Verma,TODO,0,2027-02-16,2027-02-28,,false,false,0
+994,102,Requirements and scope sign-off,220,Lakshmi Narayan,DONE,100,2026-08-02,2026-08-15,2026-08-17,false,true,0
+995,102,Solution design,221,Faizan Ali,DONE,100,2026-08-15,2026-08-28,2026-08-29,false,true,0
+996,102,Environment set-up,222,Tanvi Shah,DONE,100,2026-08-28,2026-09-10,2026-09-12,false,true,0
+997,102,"Core build, phase 1",223,Gaurav Mishra,DONE,100,2026-09-10,2026-09-23,2026-09-26,false,true,0
+998,102,"Core build, phase 2",224,Shruti Hegde,DONE,100,2026-09-23,2026-10-06,2026-10-06,false,false,0
+999,102,Integration,225,Naveen Gowda,DONE,100,2026-10-06,2026-10-19,2026-10-19,false,false,0
+1000,102,System testing,211,Rahul Verma,DONE,100,2026-10-19,2026-11-01,2026-11-01,false,false,0
+1001,102,User acceptance testing,212,Sneha Patil,DONE,100,2026-11-01,2026-11-14,2026-11-13,false,false,0
+1002,102,Training and documentation,213,Karthik Subramanian,DONE,100,2026-11-14,2026-11-27,2026-11-26,false,false,0
+1003,102,Go-live and handover,214,Neha Gupta,DONE,100,2026-11-27,2026-12-10,2026-12-08,false,false,0
+1004,103,Requirements and scope sign-off,223,Gaurav Mishra,DONE,100,2026-10-16,2026-10-28,2026-10-31,false,true,0
+1005,103,Solution design,224,Shruti Hegde,DONE,100,2026-10-28,2026-11-09,2026-11-12,false,true,0
+1006,103,Environment set-up,225,Naveen Gowda,DONE,100,2026-11-09,2026-11-21,2026-11-19,false,false,0
+1007,103,"Core build, phase 1",211,Rahul Verma,DONE,100,2026-11-21,2026-12-03,2026-12-09,false,true,0
+1008,103,"Core build, phase 2",212,Sneha Patil,DONE,100,2026-12-03,2026-12-15,2026-12-15,false,false,0
+1009,103,Integration,213,Karthik Subramanian,DONE,100,2026-12-15,2026-12-27,2026-12-30,false,true,0
+1010,103,System testing,214,Neha Gupta,IN_PROGRESS,51,2026-12-27,2027-01-08,,false,false,0
+1011,103,User acceptance testing,215,Aditya Joshi,TODO,0,2027-01-08,2027-01-20,,false,false,0
+1012,103,Training and documentation,216,Pooja Bhat,TODO,0,2027-01-20,2027-02-01,,false,false,0
+1013,103,Go-live and handover,217,Manoj Kumar,TODO,0,2027-02-01,2027-02-13,,false,false,0
+1014,104,Requirements and scope sign-off,211,Rahul Verma,DONE,100,2026-11-15,2026-11-27,2026-11-26,false,false,0
+1015,104,Solution design,212,Sneha Patil,DONE,100,2026-11-27,2026-12-09,2026-12-17,false,true,0
+1016,104,Environment set-up,213,Karthik Subramanian,DONE,100,2026-12-09,2026-12-21,2026-12-21,false,false,0
+1017,104,"Core build, phase 1",214,Neha Gupta,IN_PROGRESS,43,2026-12-21,2027-01-02,,false,false,0
+1018,104,"Core build, phase 2",215,Aditya Joshi,TODO,0,2027-01-02,2027-01-14,,false,false,0
+1019,104,Integration,216,Pooja Bhat,TODO,0,2027-01-14,2027-01-26,,false,false,0
+1020,104,System testing,217,Manoj Kumar,TODO,0,2027-01-26,2027-02-07,,false,false,0
+1021,104,User acceptance testing,218,Ritu Singh,TODO,0,2027-02-07,2027-02-19,,false,false,0
+1022,104,Training and documentation,219,Harsh Vardhan,TODO,0,2027-02-19,2027-03-03,,false,false,0
+1023,104,Go-live and handover,220,Lakshmi Narayan,TODO,0,2027-03-03,2027-03-15,,false,false,0
+1024,105,Requirements and scope sign-off,214,Neha Gupta,DONE,100,2026-09-21,2026-10-01,2026-09-30,false,false,0
+1025,105,Solution design,215,Aditya Joshi,DONE,100,2026-10-01,2026-10-10,2026-10-08,false,false,0
+1026,105,Environment set-up,216,Pooja Bhat,IN_PROGRESS,67,2026-10-10,2026-10-20,,true,true,71
+1027,105,"Core build, phase 1",217,Manoj Kumar,DONE,100,2026-10-20,2026-10-29,2026-10-28,false,false,0
+1028,105,"Core build, phase 2",218,Ritu Singh,DONE,100,2026-10-29,2026-11-08,2026-11-10,false,true,0
+1029,105,Integration,219,Harsh Vardhan,IN_PROGRESS,51,2026-11-08,2026-11-17,,true,true,43
+1030,105,System testing,220,Lakshmi Narayan,IN_PROGRESS,69,2026-11-17,2026-11-27,,true,true,33
+1031,105,User acceptance testing,221,Faizan Ali,IN_PROGRESS,40,2026-11-27,2026-12-06,,true,true,24
+1032,105,Training and documentation,222,Tanvi Shah,DONE,100,2026-12-06,2026-12-16,2026-12-15,false,false,0
+1033,105,Go-live and handover,223,Gaurav Mishra,DONE,100,2026-12-16,2026-12-25,2026-12-23,false,false,0
+1034,106,Requirements and scope sign-off,217,Manoj Kumar,DONE,100,2026-08-22,2026-09-01,2026-09-03,false,true,0
+1035,106,Solution design,218,Ritu Singh,DONE,100,2026-09-01,2026-09-11,2026-09-14,false,true,0
+1036,106,Environment set-up,219,Harsh Vardhan,DONE,100,2026-09-11,2026-09-21,2026-09-25,false,true,0
+1037,106,"Core build, phase 1",220,Lakshmi Narayan,DONE,100,2026-09-21,2026-10-01,2026-09-29,false,false,0
+1038,106,"Core build, phase 2",221,Faizan Ali,DONE,100,2026-10-01,2026-10-11,2026-10-11,false,false,0
+1039,106,Integration,222,Tanvi Shah,DONE,100,2026-10-11,2026-10-21,2026-10-19,false,false,0
+1040,106,System testing,223,Gaurav Mishra,DONE,100,2026-10-21,2026-10-31,2026-10-29,false,false,0
+1041,106,User acceptance testing,224,Shruti Hegde,DONE,100,2026-10-31,2026-11-10,2026-11-08,false,false,0
+1042,106,Training and documentation,225,Naveen Gowda,DONE,100,2026-11-10,2026-11-20,2026-11-20,false,false,0
+1043,106,Go-live and handover,211,Rahul Verma,DONE,100,2026-11-20,2026-11-30,2026-11-27,false,false,0
+1044,107,Requirements and scope sign-off,220,Lakshmi Narayan,DONE,100,2026-09-11,2026-09-24,2026-10-02,false,true,0
+1045,107,Solution design,221,Faizan Ali,IN_PROGRESS,46,2026-09-24,2026-10-07,,true,true,84
+1046,107,Environment set-up,222,Tanvi Shah,DONE,100,2026-10-07,2026-10-20,2026-10-19,false,false,0
+1047,107,"Core build, phase 1",223,Gaurav Mishra,DONE,100,2026-10-20,2026-11-02,2026-10-31,false,false,0
+1048,107,"Core build, phase 2",224,Shruti Hegde,DONE,100,2026-11-02,2026-11-15,2026-11-14,false,false,0
+1049,107,Integration,225,Naveen Gowda,IN_PROGRESS,49,2026-11-15,2026-11-28,,true,true,32
+1050,107,System testing,211,Rahul Verma,IN_PROGRESS,46,2026-11-28,2026-12-11,,true,true,19
+1051,107,User acceptance testing,212,Sneha Patil,IN_PROGRESS,82,2026-12-11,2026-12-24,,true,true,6
+1052,107,Training and documentation,213,Karthik Subramanian,TODO,0,2026-12-24,2027-01-06,,false,false,0
+1053,107,Go-live and handover,214,Neha Gupta,TODO,0,2027-01-06,2027-01-19,,false,false,0
+1054,108,Requirements and scope sign-off,223,Gaurav Mishra,DONE,100,2026-11-30,2026-12-12,2026-12-13,false,true,0
+1055,108,Solution design,224,Shruti Hegde,DONE,100,2026-12-12,2026-12-24,2026-12-30,false,true,0
+1056,108,Environment set-up,225,Naveen Gowda,TODO,0,2026-12-24,2027-01-05,,false,false,0
+1057,108,"Core build, phase 1",211,Rahul Verma,TODO,0,2027-01-05,2027-01-17,,false,false,0
+1058,108,"Core build, phase 2",212,Sneha Patil,TODO,0,2027-01-17,2027-01-29,,false,false,0
+1059,108,Integration,213,Karthik Subramanian,TODO,0,2027-01-29,2027-02-10,,false,false,0
+1060,108,System testing,214,Neha Gupta,TODO,0,2027-02-10,2027-02-22,,false,false,0
+1061,108,User acceptance testing,215,Aditya Joshi,TODO,0,2027-02-22,2027-03-06,,false,false,0
+1062,108,Training and documentation,216,Pooja Bhat,TODO,0,2027-03-06,2027-03-18,,false,false,0
+1063,108,Go-live and handover,217,Manoj Kumar,TODO,0,2027-03-18,2027-03-30,,false,false,0
+1064,109,Requirements and scope sign-off,211,Rahul Verma,TODO,0,2027-01-09,2027-01-18,,false,false,0
+1065,109,Solution design,212,Sneha Patil,TODO,0,2027-01-18,2027-01-27,,false,false,0
+1066,109,Environment set-up,213,Karthik Subramanian,TODO,0,2027-01-27,2027-02-05,,false,false,0
+1067,109,"Core build, phase 1",214,Neha Gupta,TODO,0,2027-02-05,2027-02-14,,false,false,0
+1068,109,"Core build, phase 2",215,Aditya Joshi,TODO,0,2027-02-14,2027-02-23,,false,false,0
+1069,109,Integration,216,Pooja Bhat,TODO,0,2027-02-23,2027-03-04,,false,false,0
+1070,109,System testing,217,Manoj Kumar,TODO,0,2027-03-04,2027-03-13,,false,false,0
+1071,109,User acceptance testing,218,Ritu Singh,TODO,0,2027-03-13,2027-03-22,,false,false,0
+1072,109,Training and documentation,219,Harsh Vardhan,TODO,0,2027-03-22,2027-03-31,,false,false,0
+1073,109,Go-live and handover,220,Lakshmi Narayan,TODO,0,2027-03-31,2027-04-09,,false,false,0
+1074,110,Requirements and scope sign-off,214,Neha Gupta,DONE,100,2026-10-11,2026-10-20,2026-10-26,false,true,0
+1075,110,Solution design,215,Aditya Joshi,DONE,100,2026-10-20,2026-10-29,2026-10-28,false,false,0
+1076,110,Environment set-up,216,Pooja Bhat,IN_PROGRESS,48,2026-10-29,2026-11-07,,true,true,53
+1077,110,"Core build, phase 1",217,Manoj Kumar,IN_PROGRESS,83,2026-11-07,2026-11-16,,true,true,44
+1078,110,"Core build, phase 2",218,Ritu Singh,DONE,100,2026-11-16,2026-11-25,2026-11-24,false,false,0
+1079,110,Integration,219,Harsh Vardhan,DONE,100,2026-11-25,2026-12-04,2026-12-07,false,true,0
+1080,110,System testing,220,Lakshmi Narayan,DONE,100,2026-12-04,2026-12-13,2026-12-11,false,false,0
+1081,110,User acceptance testing,221,Faizan Ali,DONE,100,2026-12-13,2026-12-22,2026-12-20,false,false,0
+1082,110,Training and documentation,222,Tanvi Shah,IN_PROGRESS,27,2026-12-22,2026-12-31,,false,false,0
+1083,110,Go-live and handover,223,Gaurav Mishra,TODO,0,2026-12-31,2027-01-09,,false,false,0
